@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Catalogue</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+background:#222;
+padding:15px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+}
+
+.products{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+gap:20px;
+
+padding:20px;
+
+}
+
+.card{
+
+border:1px solid #ddd;
+
+padding:20px;
+
+text-align:center;
+
+border-radius:10px;
+
+transition:.4s;
+
+}
+
+.card:hover{
+
+transform:scale(1.05);
+
+box-shadow:0 5px 10px gray;
+
+}
+
+img{
+
+width:150px;
+
+height:150px;
+
+}
+
+button{
+
+padding:10px;
+
+margin-top:10px;
+
+background:#007bff;
+
+color:white;
+
+border:none;
+
+cursor:pointer;
+
+}
+
+button:hover{
+
+background:#0056b3;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<h2 style="color:white;">My Shop</h2>
+
+<div>
+
+<a href="catalogue.html">Catalogue</a>
+
+<a href="cart.html">Cart</a>
+
+<a href="login.html">Logout</a>
+
+</div>
+
+</nav>
+
+<div class="products">
+
+<div class="card">
+
+<img src="https://via.placeholder.com/150">
+
+<h3>Laptop</h3>
+
+<p>$800</p>
+
+<button>Add to Cart</button>
+
+</div>
+
+<div class="card">
+
+<img src="https://via.placeholder.com/150">
+
+<h3>Headphones</h3>
+
+<p>$100</p>
+
+<button>Add to Cart</button>
+
+</div>
+
+<div class="card">
+
+<img src="https://via.placeholder.com/150">
+
+<h3>Smart Watch</h3>
+
+<p>$250</p>
+
+<button>Add to Cart</button>
+
+</div>
+
+<div class="card">
+
+<img src="https://via.placeholder.com/150">
+
+<h3>Mobile Phone</h3>
+
+<p>$600</p>
+
+<button>Add to Cart</button>
+
+</div>
+
+</div>
+
+</body>
+</html>
